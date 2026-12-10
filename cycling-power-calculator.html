@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cycling Power Calculator | Pedal Metrics</title>
+    <meta name="description" content="An Android app with three calculators for cyclists: target watts from FTP, watts per kilo, and FTP from a 20-minute test. Now in beta.">
+    <link rel="canonical" href="https://pedalmetrics.com/cycling-power-calculator.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Pedal Metrics">
+    <meta property="og:title" content="Cycling Power Calculator | Pedal Metrics">
+    <meta property="og:description" content="An Android app with three calculators for cyclists: target watts from FTP, watts per kilo, and FTP from a 20-minute test. Now in beta.">
+    <meta property="og:url" content="https://pedalmetrics.com/cycling-power-calculator.html">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <script>
+        document.documentElement.classList.add('js');
+        try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark'; } catch (e) {}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&amp;family=Poppins:wght@700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container nav">
+            <a class="logo" href="index.html">Pedal Metrics</a>
+            <nav aria-label="Main">
+                <ul class="nav-links" id="nav-menu">
+                    <li><a href="index.html#apps">Apps</a></li>
+                    <li><a href="cycling-power-calculator.html" aria-current="page">Cycling Power Calculator</a></li>
+                    <li><a href="become-a-tester.html">Become a tester</a></li>
+                </ul>
+            </nav>
+            <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch between light and dark mode">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+            </button>
+            <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+            </button>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <h1>Cycling Power Calculator</h1>
+                    <p class="lead">Three quick calculators for training with power: target watts, watts per kilo, and FTP. Type in two numbers and get your answer.</p>
+                    <div class="btn-row">
+                        <a class="btn btn-primary" href="become-a-tester.html">Become a tester</a>
+                    </div>
+                    <p class="status" style="margin-top: 28px;">Free, in beta on Android</p>
+                </div>
+                <div class="phone">
+                    <img src="assets/img/cpc-power-zones-full.png" width="720" height="1516" alt="The app's Power Zone Calculator, with tabs for Power Zones, W/kg Rating and FTP Target">
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="container">
+                <h2>What it calculates</h2>
+                <div class="tools">
+                    <div>
+                        <img src="assets/img/cpc-power-zones.png" width="720" height="806" loading="lazy" alt="Power Zone Calculator screen">
+                        <h3>Target watts</h3>
+                        <p class="muted">Workout says 90% of FTP? Enter your FTP and the percentage to get the watts to hold.</p>
+                    </div>
+                    <div>
+                        <img src="assets/img/cpc-watts-per-kilo.png" width="720" height="806" loading="lazy" alt="Watts per Kilogram screen">
+                        <h3>Watts per kilo</h3>
+                        <p class="muted">Enter your FTP and weight to get your power-to-weight ratio, the number that matters most on a climb.</p>
+                    </div>
+                    <div>
+                        <img src="assets/img/cpc-ftp-target.png" width="720" height="806" loading="lazy" alt="FTP Target Calculator screen">
+                        <h3>FTP target</h3>
+                        <p class="muted">Enter the FTP you're aiming for and your average power from a 20-minute test. FTP is taken as 95% of that average.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container guide">
+                <div>
+                    <h2>New to FTP? The app explains it.</h2>
+                    <p class="muted">FTP, or Functional Threshold Power, is roughly the most power you can hold for an hour. The app includes short guides on:</p>
+                    <ul class="plain-list">
+                        <li>what power zones are and why you'd train in them</li>
+                        <li>how to do a 20-minute FTP test, from warm-up to cool-down</li>
+                        <li>how to get an accurate result, and when to skip the test</li>
+                    </ul>
+                </div>
+                <img src="assets/img/cpc-testing-tips.png" width="720" height="910" loading="lazy" alt="The app's Tips for Accurate Testing guide, covering rest, conditions, pacing and how often to retest">
+            </div>
+        </section>
+
+        <section class="section section-alt cta">
+            <div class="container">
+                <h2>Try it before it launches</h2>
+                <p class="lead">The app is free. You need an Android phone, a Google account, and 14 days.</p>
+                <div class="btn-row">
+                    <a class="btn btn-primary" href="become-a-tester.html">Become a tester</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Pedal Metrics</p>
+            <nav aria-label="Footer">
+                <a href="become-a-tester.html">Become a tester</a>
+                <a href="privacy-policy.html">Privacy policy</a>
+                <a href="mailto:jcsainsworth@gmail.com">Contact</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
