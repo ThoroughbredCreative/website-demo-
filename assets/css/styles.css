@@ -196,33 +196,10 @@ a { color: var(--accent-text); text-underline-offset: 3px; }
 .steps h3 { padding-top: 11px; margin-bottom: 8px; }
 .steps p { color: var(--text-secondary); max-width: 62ch; }
 .steps p + p { margin-top: 10px; }
+.steps .btn-row { margin-top: 20px; }
 
 .split { display: grid; grid-template-columns: 1fr 1.25fr; gap: 64px; align-items: start; }
 .split h2 { margin-bottom: 18px; }
-
-/* Email panel inside step one */
-.email-panel {
-    margin-top: 20px;
-    padding: 24px;
-    background: var(--surface-color);
-    border: 1px solid var(--border-color);
-    border-radius: 16px;
-}
-
-.email-line { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 18px; }
-.email-line a { overflow-wrap: anywhere; }
-
-.copy-btn {
-    padding: 8px 16px;
-    border: 1px solid var(--border-color);
-    border-radius: 50px;
-    background: none;
-    color: var(--text-primary);
-    font: 600 0.9rem 'Open Sans', sans-serif;
-    cursor: pointer;
-}
-
-.copy-btn:hover { border-color: var(--accent-text); }
 
 /* App listing: add another .app-card for each new app */
 .app-list { display: grid; gap: 28px; margin-top: 36px; }
@@ -317,8 +294,7 @@ a { color: var(--accent-text); text-underline-offset: 3px; }
     .steps > li::before { width: 40px; height: 40px; }
     .steps > li:not(:last-child)::after { left: 19px; top: 40px; }
     .steps h3 { padding-top: 8px; }
-    .email-panel { padding: 20px 16px; margin-left: -60px; position: relative; z-index: 2; }
-    .btn-row .btn, .email-panel .btn { width: 100%; padding-inline: 18px; }
+    .btn-row .btn { width: 100%; padding-inline: 18px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

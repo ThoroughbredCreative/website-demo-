@@ -24,17 +24,3 @@ document.addEventListener('keydown', (e) => {
         menuBtn.focus();
     }
 });
-
-// Copy email address, for visitors without a mail app set up
-document.querySelectorAll('[data-copy]').forEach((btn) => {
-    const label = btn.textContent;
-    btn.addEventListener('click', async () => {
-        try {
-            await navigator.clipboard.writeText(btn.dataset.copy);
-            btn.textContent = 'Copied';
-        } catch (e) {
-            btn.textContent = 'Copy failed';
-        }
-        setTimeout(() => { btn.textContent = label; }, 2000);
-    });
-});
